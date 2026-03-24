@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Cloud Pricing Calculator"
+version = "1.0.0"
+id = "artifacts/cloud-pricing"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 18585
+
+[services.development]
+run = "pnpm --filter @workspace/cloud-pricing run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/cloud-pricing", "run", "build" ]
+publicDir = "artifacts/cloud-pricing/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "18585"
+BASE_PATH = "/"

@@ -1,0 +1,13 @@
+packages:
+  "framer-motion": "For smooth layout transitions when adding/removing estimates"
+  "recharts": "For rendering cost breakdown charts (pie and bar charts)"
+  "uuid": "For generating unique client-side IDs for new estimates"
+  "@types/uuid": "TypeScript definitions for uuid"
+  "date-fns": "For formatting project dates nicely"
+
+images: []
+
+notes:
+  - "The API expects config objects to be passed to calculate endpoint. The exact shape depends on the service fields."
+  - "We assume standard REST hooks are available via @workspace/api-client-react."
+  - "We use uuid for temporary client-side IDs before projects are saved."

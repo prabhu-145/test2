@@ -1,0 +1,178 @@
+Got it — you want a **perfect PRD-style prompt** to replicate the AWS Pricing Calculator web app (that page). I’ll give you a **clean, professional PRD prompt** you can directly use with AI builders (like Bytebot, Lovable, Replit AI, etc.) or for your project documentation.
+
+---
+
+## ✅ **PRD Prompt: AWS Pricing Calculator Clone**
+
+### Product Requirements Document (PRD)
+
+#### 1. Product Title
+
+Cloud Cost Estimation Web Application (AWS Pricing Calculator Clone)
+
+---
+
+#### 2. Objective
+
+Build a web-based application that allows users to estimate cloud infrastructure costs by selecting services, configuring usage parameters, and viewing a real-time cost summary.
+
+---
+
+#### 3. Target Users
+
+* Cloud engineers
+* DevOps engineers
+* Students learning cloud computing
+* Startups planning infrastructure costs
+
+---
+
+#### 4. Core Features
+
+##### 4.1 Service Selection
+
+* Provide a searchable list of cloud services (e.g., EC2, S3, RDS, Lambda, etc.)
+* Allow users to add multiple services to a project
+* Categorize services (Compute, Storage, Database, Networking, AI/ML)
+
+##### 4.2 Configuration Panel
+
+* Dynamic form based on selected service
+* Example (EC2):
+
+  * Instance type
+  * Region
+  * OS
+  * Usage hours
+  * Storage size
+* Forms should update in real-time
+
+##### 4.3 Pricing Engine
+
+* Calculate cost dynamically based on inputs
+* Support:
+
+  * Hourly pricing
+  * Monthly estimation
+* Use predefined pricing JSON or API
+
+##### 4.4 Summary Dashboard
+
+* Show:
+
+  * Total estimated cost
+  * Service-wise breakdown
+* Display:
+
+  * Charts (pie/bar)
+  * Table summary
+
+##### 4.5 Edit & Remove Services
+
+* Users can:
+
+  * Modify configurations
+  * Delete services
+* Auto-update total cost
+
+##### 4.6 Save & Load Projects
+
+* Save configurations locally or via backend
+* Load previously saved estimates
+
+---
+
+#### 5. UI/UX Requirements
+
+* Clean, modern dashboard UI
+* Left panel → Services list
+* Center → Configuration form
+* Right panel → Cost summary
+* Responsive design
+* Smooth transitions and updates
+
+---
+
+#### 6. Tech Stack
+
+Frontend:
+
+* React.js (preferred)
+* Tailwind CSS
+
+Backend (optional):
+
+* Node.js / Express
+* REST API for pricing
+
+Data:
+
+* Static JSON (initial version)
+* Future: integrate real cloud pricing APIs
+
+---
+
+#### 7. Functional Flow
+
+1. User opens app
+2. Selects a cloud service
+3. Configures parameters
+4. Cost updates instantly
+5. Adds multiple services
+6. Views total estimate
+7. Saves or exports project
+
+---
+
+#### 8. Future Enhancements
+
+* Multi-cloud support (Azure, GCP)
+* AI-based cost optimization suggestions
+* Export to PDF/Excel
+* User authentication
+* Real-time pricing API integration
+
+---
+
+#### 9. Success Metrics
+
+* Accurate cost estimation
+* Fast UI response (<1 sec updates)
+* Easy service configuration
+* High usability score
+
+---
+
+#### 10. Constraints
+
+* Initial version uses static pricing data
+* Must support at least 10+ services
+* Should work without login (MVP)
+
+---
+
+### One-Line Prompt (for AI builders)
+
+"Build a web app like AWS Pricing Calculator where users can select cloud services, configure parameters dynamically, and see real-time cost estimation with a summary dashboard."
+
+---
+
+## 💡 Bonus (Important for your project)
+
+If you're building this for **placement / project expo**, you should **add one unique feature**:
+
+👉 AI Cost Optimizer
+
+* Suggest cheaper alternatives
+* Example: “Use t3 instead of m5 → save 30%”
+
+---
+
+If you want next step, I can give you:
+
+* 🔥 Full system architecture diagram
+* 💻 React frontend starter code
+* ⚙️ Pricing JSON structure (ready to use)
+* 🤖 AI feature integration idea
+
+Just tell me 👍
